@@ -1,7 +1,8 @@
 ﻿<!DOCTYPE html>
-<html>
+<html lang="ru">
 <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Лабораторная работа №1</title>
     <link href="lib/bootstrap/dist/css/bootstrap.css" rel="stylesheet" />
     <link href="lib/font-awesome/css/all.css" rel="stylesheet" />
@@ -10,18 +11,110 @@
 <body>
     <header>
         <div class="container">
-            <!-- Панель навигации-->
-            <span class="nav-color">Заголовок страницы</span>
-        </div><!-- container- конец-->
-    </header><!-- header- конец-->
+            <!-- Панель навигации -->
+            <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+                <!-- меню сайта -->
+                <a class="navbar-brand" href="#">WebLabsV06</a>
+                <div class="navbar-nav">
+                    <a class="nav-item nav-link active" href="#">Лб 1</a>
+                    <a class="nav-item nav-link" href="#">Каталог</a>
+                    <a class="nav-item nav-link" href="#">Администрирование</a>
+                </div>
+                <!-- меню сайта - конец -->
+                <!-- Информация пользователя -->
+                <a href="#" class="navbar-text ms-auto">
+                    00,0 руб <i class="fas fa-shopping-cart nav-color"></i> (0)
+                </a>
+                <div class="dropdown ms-4 nav-color">
+                    <a class="dropdown-toggle" id="dropdownMenuButton" role="button"
+                       data-bs-toggle="dropdown" aria-expanded="false">
+                        <img src="Images/avatar.jpg" width="30" alt="User" class="rounded" />
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                        <div class="dropdown-item-text">
+                            <img src="Images/avatar.jpg" width="50" alt="User" class="rounded" />
+                            user@mail.ru
+                        </div>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#">Мои товары</a>
+                        <a class="dropdown-item" href="#">Log off</a>
+                    </div>
+                </div>
+                <!-- Информация пользователя - конец -->
+            </nav><!-- Панель навигации - конец -->
+        </div><!-- container - конец -->
+    </header><!-- header - конец -->
 
     <main class="container">
-        Содержимое страницы
+        <h1>Лабораторная работа 1</h1>
+
+        <h2>Список</h2>
+        <ol type="A">
+            <li>элемент 1 списка</li>
+            <li>элемент 2 списка</li>
+        </ol>
+        <hr />
+
+        <h2>Форма</h2>
+        <form method="get">
+            <div class="row mb-2">
+                <div class="col-sm-2"></div>
+                <div class="col-sm-10">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="chk1" id="chk1" />
+                        <label class="form-check-label" for="chk1">Чек-бокс 1</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="chk2" id="chk2" />
+                        <label class="form-check-label" for="chk2">Чек-бокс 2</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-sm-2"></div>
+                <div class="col-sm-10">
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="radio" id="radio1" value="1" checked />
+                        <label class="form-check-label" for="radio1">Радио-1</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="radio" id="radio2" value="2" />
+                        <label class="form-check-label" for="radio2">Радио-2</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="radio" id="radio3" value="3" />
+                        <label class="form-check-label" for="radio3">Радио-3</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <label for="login" class="col-sm-2 col-form-label">Логин:</label>
+                <div class="col-sm-10">
+                    <input type="text" class="form-control" id="login" name="login" placeholder="Введите имя" />
+                </div>
+            </div>
+            <div class="row mb-3">
+                <label for="pass" class="col-sm-2 col-form-label">Пароль:</label>
+                <div class="col-sm-10">
+                    <input type="password" class="form-control" id="pass" name="pass" placeholder="Введите пароль" />
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-info">Отправить</button>
+        </form>
     </main>
 
     <footer class="fixed-bottom">
         <div class="container">
-            <span class="nav-color">Подвал страницы</span>
+            <div class="navbar navbar-dark navbar-expand-md bg-dark">
+                <div class="navbar-nav ms-auto flex-row">
+                    <a class="nav-item nav-link px-2" href="http://www.facebook.com"><i class="fab fa-facebook-f fa-2x"></i></a>
+                    <a class="nav-item nav-link px-2" href="http://www.vk.com"><i class="fab fa-vk fa-2x"></i></a>
+                    <a class="nav-item nav-link px-2" href="http://www.twitter.com"><i class="fab fa-twitter fa-2x"></i></a>
+                </div>
+            </div>
         </div>
     </footer>
 
